@@ -1,0 +1,8 @@
+# Ignore all wav audio files
+*.wav
+
+# (Optional) Python cache and venv
+__pycache__/
+*.pyc
+.venv/
+venv/
